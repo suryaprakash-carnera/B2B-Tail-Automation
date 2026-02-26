@@ -29,8 +29,8 @@ await expect(page).toHaveURL('https://app-dev.b2btail.com/business-info'); // ve
 } );
 
 // Test case for sign-in with INvalid user
-/* test('Login B2b with invalid credentials', async ({ page }) => {
+test('Login B2b with invalid credentials', async ({ page }) => {
 //await loginpage1.b2bloginpage(); // navigate to login page
 await loginpage1.login('suryaprakash+2@getcarnera.com', 'Admin@123');
 await expect(page.locator('.text-destructive')).toHaveText('Invalid email or password');
-} ); */
+} );
