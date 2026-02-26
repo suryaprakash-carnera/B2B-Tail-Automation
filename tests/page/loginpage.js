@@ -21,7 +21,7 @@ class loginpage {
     await this.emailinput.fill(email);   // fill email input field with email parameter
     await this.passwordinput.fill(password); // fill password input field with password parameter
     await Promise.all([
-    this.page.waitForNavigation(),  // wait for redirect
+   // this.page.waitForNavigation(),  // wait for redirect
 
     this.loginbutton.click() // click login button  
     ]);
